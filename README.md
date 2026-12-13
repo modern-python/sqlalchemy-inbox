@@ -31,6 +31,10 @@ pip install sqlalchemy-inbox
 
 You also need an async PostgreSQL driver, such as asyncpg.
 
+<p align="center">
+  <img src="docs/assets/sqlalchemy-inbox-sticker.png" alt="sqlalchemy-inbox sticker" width="240">
+</p>
+
 ## The table
 
 Attach the table to your own `MetaData` and write the Alembic migration yourself. The package owns
